@@ -22,7 +22,7 @@
 
 |Herramienta| Descripción|
 |-----------|------------|
-|Kraken| Kraken es una herramienta de prueba automatizada de código abierto para Android y web. Funciona como una caja negra, por lo que no necesita acceso al código fuente. Puede ejecutarse con el archivo APK para Android o la URL para la web. Utiliza señalización para coordinar la comunicación entre dispositivos |
+|[Kraken](Kraken)| Kraken es una herramienta de prueba automatizada de código abierto para Android y web. Funciona como una caja negra, por lo que no necesita acceso al código fuente. Puede ejecutarse con el archivo APK para Android o la URL para la web. Utiliza señalización para coordinar la comunicación entre dispositivos |
 |Cypress||
 
 
