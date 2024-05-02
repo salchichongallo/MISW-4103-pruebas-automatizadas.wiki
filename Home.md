@@ -12,7 +12,7 @@
 
 |Funcionalidad|Descripción|
 |-------------|-----------|
-|Crear post| La función de creación de posts en Ghost permite a los usuarios generar contenido a través de la plataforma. Los usuarios pueden redactar texto, adjuntar imágenes y enlaces, y personalizar el formato de sus publicaciones para los diferentes miembros|
+|[Crear post](Escenarios-‐-Crear-Post)| La función de creación de posts en Ghost permite a los usuarios generar contenido a través de la plataforma. Los usuarios pueden redactar texto, adjuntar imágenes y enlaces, y personalizar el formato de sus publicaciones para los diferentes miembros|
 |Crear tags| |
 |Crear página| |
 |Crear miembro| |
