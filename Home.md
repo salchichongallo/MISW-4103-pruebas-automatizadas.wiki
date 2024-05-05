@@ -13,7 +13,7 @@
 |Funcionalidad|Descripción|
 |-------------|-----------|
 |[Crear post](Escenarios-‐-Crear-Post)| La función de creación de posts en Ghost permite a los usuarios generar contenido a través de la plataforma. Los usuarios pueden redactar texto, adjuntar imágenes y enlaces, y personalizar el formato de sus publicaciones para los diferentes miembros|
-|Crear tags| |
+|Crear tags| La creación de un tag en Ghost te permite organizar tus publicaciones mediante etiquetas. Estas etiquetas son una lista vinculada por defecto, pero puedes personalizar el formato y desactivar los enlaces. Las etiquetas se muestran en el orden en que las agregas y puedes reorganizarlas fácilmente. Cada tag tiene su propia página que lista todas las publicaciones asociadas a él, pero este contexto solo se establece en la lista de publicaciones para ese tag, no en las publicaciones individuales. |
 |Crear página| |
 |Crear miembro| |
 |Borrar tag| |
