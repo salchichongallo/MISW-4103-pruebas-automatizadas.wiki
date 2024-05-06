@@ -23,7 +23,7 @@
 |Herramienta| Descripción|
 |-----------|------------|
 |[Kraken](Kraken)| Kraken es una herramienta de prueba automatizada de código abierto para Android y web. Funciona como una caja negra, por lo que no necesita acceso al código fuente. Puede ejecutarse con el archivo APK para Android o la URL para la web. Utiliza señalización para coordinar la comunicación entre dispositivos |
-|[Cypress](Cypress)||
+|[Cypress](Cypress)| Cypress es una herramienta de pruebas de extremo a extremo (E2E) para aplicaciones web de código abierto. A diferencia de Selenium, Cypress ofrece pruebas más rápidas, fáciles y confiables. Permite escribir pruebas unitarias, de integración y de extremo a extremo. Sus características incluyen una interfaz de usuario interactiva, espera automática y la capacidad de capturar pantallas y grabar videos de pruebas.|
 
 
 
