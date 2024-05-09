@@ -1,5 +1,6 @@
 ## Versiones desplegadas
 [Versión Ghost: 3.42.9](http://ec2-54-158-234-189.compute-1.amazonaws.com:2368/ghost)
+
 [Versión Ghost: 5.82.2](http://ec2-54-91-89-99.compute-1.amazonaws.com:2368/ghost/)
 
 ## Descripción de escenarios
