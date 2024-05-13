@@ -29,7 +29,7 @@
 |[Backstop JS](Backstop-JS)| Backstop.js es una herramienta interesante para realizar comparaciones visuales y obtener información a partir de imágenes sobre una interfaz gráfica se llama Backstop.js. Ésta permite generar reportes de comparación sobre una aplicación web haciendo uso de JavaScript y HTML. Se distribuye como una herramienta de línea de comandos integrada con Node.js y permite extraer información de la interfaz y realizar comparaciones visuales.  |
 
 ## Sistema de registro de incidencias
-Link:
+1. [Login](https://github.com/salchichongallo/MISW-4103-pruebas-automatizadas/issues/47)
 
 ## Sustentación y análisis (Video)
 [Análisis regresión visual (VIDEO)](https://drive.google.com/file/d/12bqIjAq1r4c38ielqh8P5VsaDRyjrob0/view)
