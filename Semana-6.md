@@ -37,3 +37,6 @@
 
 ## Sustentación y análisis (Video)
 [Análisis regresión visual (VIDEO)](https://drive.google.com/file/d/12bqIjAq1r4c38ielqh8P5VsaDRyjrob0/view)
+
+## Release - visual regression
+https://github.com/salchichongallo/MISW-4103-pruebas-automatizadas/releases/tag/v1.0.1
