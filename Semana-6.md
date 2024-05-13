@@ -32,6 +32,7 @@
 1. [Login](https://github.com/salchichongallo/MISW-4103-pruebas-automatizadas/issues/47)
 2. [Dashboard](https://github.com/salchichongallo/MISW-4103-pruebas-automatizadas/issues/48)
 3. [Formulario Crear Tag](https://github.com/salchichongallo/MISW-4103-pruebas-automatizadas/issues/49)
+4. [List Pages](https://github.com/salchichongallo/MISW-4103-pruebas-automatizadas/issues/50)
 
 ## Sustentación y análisis (Video)
 [Análisis regresión visual (VIDEO)](https://drive.google.com/file/d/12bqIjAq1r4c38ielqh8P5VsaDRyjrob0/view)
