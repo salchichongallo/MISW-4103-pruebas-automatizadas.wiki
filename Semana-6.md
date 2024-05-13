@@ -32,4 +32,4 @@
 Link:
 
 ## Sustentación y análisis (Video)
-Link: URL...
+[Sutentación regresión visual (VIDEO)](https://drive.google.com/file/d/12bqIjAq1r4c38ielqh8P5VsaDRyjrob0/view)
