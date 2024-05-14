@@ -31,3 +31,8 @@
 |POST-8|Author Null|Como usuario inicio sesión,Entro a la sección de Publicaciones,Entré un título, Hago clic en la publicación de descripción.Hago clic en el botón de configuración, Lleno el slug, Lleno el extracto, pongo el autor en null, Hago clic en el botón publicar, luego esperó un mensaje de error -Se requiere al menos un autor-| Funcional| Negativo |  |
 |POST-9|Fecha de publicación incorrecta|Como usuario inicio sesión,Entro a la sección de Publicaciones,Entré un título, Lleno la descripción con un párrafo, Hago clic en el botón de configuración, Lleno el slug,Completo la fecha de publicación con un número valor adicional,Hago clic en el botón publicar, entonces no debería publicarse y mostrar un mensaje de error -Formato de fecha no válido, debe ser AAAA-MM-DD -| Funcional| Negativo | Issue: Error message expected, but allows publication |
 |POST-10|Slug incorrecto|Como usuario inicio sesión,Entro a la sección de Publicaciones,Entré un título, Hago clic en la publicación de descripción.Lleno la descripción,Hago clic en el botón de configuración, Lleno el slug con un emoji, Hago clic en el botón publicar,entonces no debería publicarse y mostrar un mensaje de error -Slug no válido-| Funcional| Negativo | Issue: Error message expected, but allows publication |
+
+## Reporte de Issues
+
+|#|Nombre| Descripcción| Funcionalidad |
+|-|------|-------------|---------------|
