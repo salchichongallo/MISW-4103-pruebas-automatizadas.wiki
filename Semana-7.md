@@ -36,3 +36,4 @@
 
 |#|Nombre| Descripcción| Funcionalidad |
 |-|------|-------------|---------------|
+|[54](https://github.com/salchichongallo/MISW-4103-pruebas-automatizadas/issues/54)|Publicación con formato de fecha inválido| El sistema, al crear un Post y se ha ingresado una fecha inválida, debería no sólo mostrar el mensaje de invalidez sino NO permitir la creación del Post hasta que se seleccione una fecha válida| Crear Post |
