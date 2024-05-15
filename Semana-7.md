@@ -21,7 +21,7 @@
 
 |Identificador|Nombre|Descripción|Requerimiento|Tipo| Observaciones |
 |-------------|------|-----------|-------------|----| --------------|
-|POST-1|Creación de Post|Como usuario inicio sesión,ingresa a la sección de Publicaciones, crear una nueva publicación (con título, descripción, fragmento, extracto), y luego verifico su creación en la lista con los datos ingresados en la lista correspondiente | Funcional|Positivo| |
+|POST-1|Creación de Post|Como usuario inicio sesión,ingresa a la sección de Publicaciones, crear una nueva publicación (con título, descripción, fragmento, extracto), y luego verifico su creación en la lista con los datos ingresados en la lista correspondiente | Funcional|Positivo| En los escenarios con pruebas de pseudo datos (enviando un tipo de dato naughty en slug) puede tener errores de fallo en ejecuciones, pero no se reporta como mensaje de error dentro de Ghost|
 |POST-2|Solo para miembros|Como usuario inicio sesión, ingresa a la sección de Publicaciones, crear una nueva publicación solo para miembros con título y descripción,y valido su creación con los datos y especificaciones dadas| Funcional| Positivo| |
 |POST-3|Sin publicar| Como usuario, inicio sesión, ingresa a la sección de Publicaciones,crear una nueva publicación, sin publicarla con título, descripción y extracto,y debe aparecer en la lista de borradores con la información proporcionada correspondiente|Funcional|Positvo| |
 |POST-4|Sin publicar en lista|Como usuario inicio sesión, ingresa a la sección de Publicaciones,crear un nuevo Post con título y slug, sin publicarlo, debería guardar la información ingresada y no aparecer en la página de publicaciones| Funcional| Negativo|  |
