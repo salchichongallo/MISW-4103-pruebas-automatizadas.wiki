@@ -41,6 +41,11 @@
 | TAG-8 | Con descripción vacía| Como usuario, inicio sesión, voy a la sección de tags, creo un nuevo tag dejando el campo de descripción vacío y verifico que el sistema permite la creación del tag.| Funcional | Positivo ||
 | TAG-9 | Con SLUG mayor a 191 caracteres |Como usuario, inicio sesión y voy a la sección de tags. Intento crear un nuevo tag con un SLUG que excede los 191 caracteres y verifico que el sistema limita la longitud del SLUG o impide la creación del tag. |Funcional | Negativo ||
 | TAG-10 |Con SLUG con caracteres especiales | Como usuario, inicio sesión, voy a la sección de tags, intento crear un nuevo tag con un SLUG que contiene caracteres especiales y verifico que el sistema permita la creación del tag| Funcional | Positivo ||
+| PAGE-1 | | | |
+| PAGE-1 | | | |
+| PAGE-1 | | | |
+| PAGE-1 | | | |
+| PAGE-1 | | | |
 
 ## Reporte de Issues
 
