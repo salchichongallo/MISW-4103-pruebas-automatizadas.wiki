@@ -45,7 +45,7 @@
 | PAGE-2 | | Como usuario me conecto, entro en la sección de Páginas, creo una nueva Página como borrador y verifico su creación en la lista de Páginas | Funcional | Positivo | |
 | PAGE-3 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título, contenido e imagen como borrador y verifico su creación en la lista de Páginas | Funcional | Positivo | |
 | PAGE-4 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título, contenido, imagen y acceso sólo para miembros de pago, y verifico su creación en el listado de Páginas | Funcional | Positivo | |
-| PAGE-5 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página sólo con título y verifico su creación en la lista de Páginas | Funcional | Positivo | |
+| PAGE-5 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página sólo con título y verifico su creación en la lista de Páginas | Funcional | Positivo | Cuando el título de la página es muy largo, en el listado es recortado, por tanto se complica la verificación del título de la página recién creada. |
 | PAGE-6 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título y contenido existentes y verifico su creación en la lista de Páginas | Funcional | Positivo | |
 | PAGE-7 | | Como usuario me conecto, entro en la sección de Páginas, creo una nueva Página con contenido existente y verifico su creación en la lista de Páginas | Funcional | Positivo | |
 | PAGE-8 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título e imagen como borrador y verifico su creación en la lista de Páginas | Funcional | Positivo | |
