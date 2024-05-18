@@ -41,16 +41,16 @@
 | TAG-8 | Con descripción vacía| Como usuario, inicio sesión, voy a la sección de tags, creo un nuevo tag dejando el campo de descripción vacío y verifico que el sistema permite la creación del tag.| Funcional | Positivo ||
 | TAG-9 | Con SLUG mayor a 191 caracteres |Como usuario, inicio sesión y voy a la sección de tags. Intento crear un nuevo tag con un SLUG que excede los 191 caracteres y verifico que el sistema limita la longitud del SLUG o impide la creación del tag. |Funcional | Negativo ||
 | TAG-10 |Con SLUG con caracteres especiales | Como usuario, inicio sesión, voy a la sección de tags, intento crear un nuevo tag con un SLUG que contiene caracteres especiales y verifico que el sistema permita la creación del tag| Funcional | Positivo ||
-| PAGE-1 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página y compruebo su creación en la lista de Páginas | Funcional | | |
-| PAGE-2 | | Como usuario me conecto, entro en la sección de Páginas, creo una nueva Página como borrador y verifico su creación en la lista de Páginas | Funcional | | |
-| PAGE-3 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título, contenido e imagen como borrador y verifico su creación en la lista de Páginas | Funcional | | |
-| PAGE-4 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título, contenido, imagen y acceso sólo para miembros de pago, y verifico su creación en el listado de Páginas | Funcional | | |
-| PAGE-5 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página sólo con título y verifico su creación en la lista de Páginas | Funcional | | |
-| PAGE-6 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título y contenido existentes y verifico su creación en la lista de Páginas | Funcional | | |
-| PAGE-7 | | Como usuario me conecto, entro en la sección de Páginas, creo una nueva Página con contenido existente y verifico su creación en la lista de Páginas | Funcional | | |
-| PAGE-8 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título e imagen como borrador y verifico su creación en la lista de Páginas | Funcional | | |
-| PAGE-9 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título existente, contenido existente e imagen como borrador y verifico su creación en la lista de Páginas | Funcional | | |
-| PAGE-10 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con imagen como borrador y verifico su creación en la lista de Páginas | Funcional | | |
+| PAGE-1 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página y compruebo su creación en la lista de Páginas | Funcional | Positivo | |
+| PAGE-2 | | Como usuario me conecto, entro en la sección de Páginas, creo una nueva Página como borrador y verifico su creación en la lista de Páginas | Funcional | Positivo | |
+| PAGE-3 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título, contenido e imagen como borrador y verifico su creación en la lista de Páginas | Funcional | Positivo | |
+| PAGE-4 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título, contenido, imagen y acceso sólo para miembros de pago, y verifico su creación en el listado de Páginas | Funcional | Positivo | |
+| PAGE-5 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página sólo con título y verifico su creación en la lista de Páginas | Funcional | Positivo | |
+| PAGE-6 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título y contenido existentes y verifico su creación en la lista de Páginas | Funcional | Positivo | |
+| PAGE-7 | | Como usuario me conecto, entro en la sección de Páginas, creo una nueva Página con contenido existente y verifico su creación en la lista de Páginas | Funcional | Positivo | |
+| PAGE-8 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título e imagen como borrador y verifico su creación en la lista de Páginas | Funcional | Positivo | |
+| PAGE-9 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con título existente, contenido existente e imagen como borrador y verifico su creación en la lista de Páginas | Funcional | Positivo | |
+| PAGE-10 | | Como usuario me conecto, entro en la sección Páginas, creo una nueva Página con imagen como borrador y verifico su creación en la lista de Páginas | Funcional | Positivo | |
 
 ## Reporte de Issues
 
